@@ -1,0 +1,27 @@
+# Binaries
+/ccs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test and coverage artifacts
+*.test
+*.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# Environment
+.env
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
